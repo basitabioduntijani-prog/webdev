@@ -1,0 +1,53 @@
+/* General reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header & Footer */
+header, footer {
+  background: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Middle container */
+.container {
+  flex: 1; /* fill vertical space */
+  display: flex;
+  background: #ecf0f1;
+}
+
+/* Sidebars */
+.sidebar {
+  background: #3498db;
+  color: white;
+  padding: 20px;
+  flex: 0 0 200px; /* fixed width sidebars */
+}
+
+/* Main content */
+main {
+  flex: 1; /* grow to fill space */
+  background: #f9f9f9;
+  padding: 20px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+  .sidebar {
+    flex: 1; /* full width sidebars */
+  }
+}
